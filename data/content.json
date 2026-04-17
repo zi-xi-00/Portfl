@@ -1,0 +1,179 @@
+{
+  "hero": {
+    "name": "Muhammed Asif",
+    "title": "Automation Specialist",
+    "subtitle": "Industrial Automation · Cybersecurity · IoT & Embedded Systems",
+    "description": "Dubai-based forward-thinking Automation & Cybersecurity specialist bridging the gap between hardware and software.",
+    "email": "asif@siworkz.com",
+    "phone": "+971-544557062",
+    "website": "siworksz.com",
+    "location": "Dubai, UAE",
+    "ctaPrimary": "View My Work",
+    "ctaSecondary": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "paragraphs": [
+      "Dubai-based Forward-thinking Automation & Cybersecurity professional with a background in industrial automation, IoT and web technologies. Versatile problem solver who bridges the gap between hardware and software: from programming PLCs, SCADA systems and VFDs on factory floors to orchestrating low-code workflows with n8n, Zapier and AI agents.",
+      "Pursuing CEH certification to enhance penetration-testing capabilities. Passionate about streamlining processes, securing digital ecosystems and delivering automation solutions that scale across industries and daily life."
+    ],
+    "image": ""
+  },
+  "competencies": {
+    "title": "Core Competencies",
+    "items": [
+      {
+        "icon": "cpu",
+        "title": "Industrial & IoT Automation",
+        "description": "PLC/HMI/SCADA/VFD/DCS programming, integration of Modbus, Profibus and Ethernet/IP devices, industrial IoT deployments."
+      },
+      {
+        "icon": "workflow",
+        "title": "Workflow & Process Automation",
+        "description": "n8n, Make.com, Zapier and custom API integrations for business and personal workflows; low-code automation design; HTTP/REST."
+      },
+      {
+        "icon": "shield",
+        "title": "Cybersecurity & Penetration Testing",
+        "description": "Vulnerability assessments, custom pentesting tools (ESP32 hardware, USB Rubber Ducky clones), threat modelling; CEH candidate."
+      },
+      {
+        "icon": "code",
+        "title": "Software Development & Scripting",
+        "description": "Python, Bash, JavaScript for tool development, automation scripts and web applications."
+      },
+      {
+        "icon": "server",
+        "title": "Systems & Infrastructure",
+        "description": "Docker and containerisation, VPS provisioning, Nextcloud, local and cloud server deployment."
+      },
+      {
+        "icon": "microchip",
+        "title": "Embedded & IoT Hardware",
+        "description": "ESP32, Raspberry Pi, Arduino, ATtiny85 prototyping; wireless communications; sensor integration."
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "role": "Industrial Automation Engineer / Automation Specialist",
+        "company": "Freelance / Independent",
+        "period": "2023 – Present",
+        "location": "Dubai, UAE",
+        "bullets": [
+          "Collaborated with clients such as LogicPath, Escon and Al Hamra to design, program and troubleshoot PLC, SCADA, VFD and HMI systems across food, plastics, cosmetics, pharma, water and HVAC sectors.",
+          "Integrated complex industrial processes using Modbus and Profibus networks; improved system reliability and reduced downtime by designing fault-tolerant control logic.",
+          "Deployed industrial IoT solutions to monitor equipment health and energy consumption, enabling predictive maintenance and reducing operational costs.",
+          "Leveraged n8n and Python to automate reporting workflows and remote alerts, enhancing situational awareness for plant managers."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Key Projects & Achievements",
+    "items": [
+      {
+        "title": "Industrial Control Systems",
+        "description": "Developed 3D SCADA dashboards and PLC/HMI programs for oil & gas monitoring, chandelier control, meat mixers and hydraulic pressure systems.",
+        "tags": ["PLC", "SCADA", "HMI", "Oil & Gas"],
+        "icon": "factory"
+      },
+      {
+        "title": "IoT & Embedded Development",
+        "description": "Built a VR haptic glove prototype; designed a 3.5\" kiosk web UI; created digital counters and sensor hubs using ESP32 and Raspberry Pi.",
+        "tags": ["ESP32", "Raspberry Pi", "IoT", "Embedded"],
+        "icon": "cpu"
+      },
+      {
+        "title": "Cybersecurity Tools",
+        "description": "Engineered a USB Rubber Ducky clone and an ESP32 Marauder Evil Twin device to demonstrate wireless network exploitation.",
+        "tags": ["ESP32", "Pentesting", "Hardware", "Security"],
+        "icon": "shield"
+      },
+      {
+        "title": "Business & Home Automation",
+        "description": "Deployed a home server running n8n to orchestrate personal and e-commerce workflows, integrated AI agents for task management and client communications.",
+        "tags": ["n8n", "AI Agents", "Automation", "Self-hosted"],
+        "icon": "home"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education & Certifications",
+    "items": [
+      {
+        "degree": "Technical Diploma in Cybersecurity (CEH)",
+        "institution": "RedTeam Hacker Academy",
+        "period": "2024 – Present",
+        "status": "In Progress"
+      },
+      {
+        "degree": "Professional Diploma in Industrial Automation",
+        "institution": "IPCS Global",
+        "period": "2023 – 2024",
+        "status": "Completed"
+      },
+      {
+        "degree": "Diploma in Electronics and Communication Engineering",
+        "institution": "MGM Polytechnic",
+        "period": "2019 – 2022",
+        "status": "Completed"
+      },
+      {
+        "degree": "Vocational Higher Secondary – Electrical and Electronics Technology",
+        "institution": "MULAMANA VHSS",
+        "period": "2017 – 2019",
+        "status": "Completed"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Technical Proficiencies",
+    "categories": [
+      {
+        "name": "Programming",
+        "items": ["Python", "Bash", "React", "JavaScript", "HTML", "CSS"]
+      },
+      {
+        "name": "Industrial Protocols",
+        "items": ["Modbus", "Profibus", "Ethernet/IP"]
+      },
+      {
+        "name": "Automation Platforms",
+        "items": ["n8n", "Make.com", "Zapier"]
+      },
+      {
+        "name": "Hardware Platforms",
+        "items": ["ESP32", "Raspberry Pi", "Arduino", "ATtiny85"]
+      },
+      {
+        "name": "OS & Infrastructure",
+        "items": ["Docker", "VPS", "Nextcloud", "Cloud", "Local Servers"]
+      },
+      {
+        "name": "Security Tools",
+        "items": ["Custom Pentesting Tools", "Git", "Wireshark", "Burp Suite", "Metasploit", "Vulnerability Assessment"]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Available for freelance projects, consulting, and full-time opportunities",
+    "email": "asif@siworkz.com",
+    "phone": "+971-544557062",
+    "location": "Dubai, UAE",
+    "website": "siworksz.com",
+    "social": {
+      "linkedin": "",
+      "github": "",
+      "twitter": ""
+    }
+  },
+  "meta": {
+    "siteName": "Muhammed Asif – Portfolio",
+    "description": "Automation Specialist & Cybersecurity Enthusiast based in Dubai, UAE",
+    "themeColor": "#0ea5e9"
+  }
+}
