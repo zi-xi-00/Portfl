@@ -1,129 +1,17 @@
 @import "tailwindcss";
 
-:root {
-  --background: #0a0f1e;
-  --foreground: #e2e8f0;
-  --accent: #0ea5e9;
-  --accent-dark: #0284c7;
-  --card: #111827;
-  --card-border: #1e2d3d;
-  --muted: #64748b;
-  --surface: #0f172a;
-}
+/* Minimal global resets — full portfolio styling lives in /public/styles.css */
+*, *::before, *::after { box-sizing: border-box; }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
+html, body {
   margin: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: var(--background);
-  color: var(--foreground);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
-  line-height: 1.6;
-}
-
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: var(--background);
-}
-::-webkit-scrollbar-thumb {
-  background: var(--card-border);
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: var(--accent);
-}
-
-.gradient-text {
-  background: linear-gradient(135deg, #0ea5e9, #38bdf8, #7dd3fc);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.section-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 1.5rem;
-}
-
-.card {
-  background: var(--card);
-  border: 1px solid var(--card-border);
-  border-radius: 12px;
-  transition: border-color 0.2s, transform 0.2s;
-}
-
-.card:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
-}
-
-.btn-primary {
-  background: var(--accent);
-  color: white;
-  border: none;
-  padding: 0.75rem 1.75rem;
-  border-radius: 8px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s, transform 0.1s;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.btn-primary:hover {
-  background: var(--accent-dark);
-  transform: translateY(-1px);
-}
-
-.btn-outline {
-  background: transparent;
-  color: var(--accent);
-  border: 1px solid var(--accent);
-  padding: 0.75rem 1.75rem;
-  border-radius: 8px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s, transform 0.1s;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.btn-outline:hover {
-  background: rgba(14, 165, 233, 0.1);
-  transform: translateY(-1px);
-}
-
-.section-title {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 0.5rem;
+  padding: 0;
+  background: #0a0e16;
   color: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
 }
 
-.section-divider {
-  width: 48px;
-  height: 3px;
-  background: linear-gradient(90deg, #0ea5e9, #38bdf8);
-  border-radius: 2px;
-  margin-bottom: 2.5rem;
-}
-
-@media (max-width: 768px) {
-  .section-title {
-    font-size: 1.5rem;
-  }
-}
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0e16; }
+::-webkit-scrollbar-thumb { background: rgba(74,222,128,0.2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(74,222,128,0.4); }

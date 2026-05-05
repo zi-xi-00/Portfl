@@ -1,15 +1,28 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 import SessionProvider from "@/components/SessionProvider";
 
-const inter = Inter({ subsets: ["latin"] });
-
 export const metadata: Metadata = {
-  title: "Muhammed Asif – Automation Specialist",
-  description: "Automation & Cybersecurity specialist based in Dubai, UAE. Industrial Automation, IoT, Embedded Systems.",
-  keywords: ["automation", "cybersecurity", "PLC", "SCADA", "IoT", "Dubai"],
+  title: "Muhammed Asif — Automation Specialist",
+  description:
+    "Dubai-based Automation & Cybersecurity specialist. Industrial Automation, IoT, Embedded Systems, and AI workflows.",
+  keywords: [
+    "automation",
+    "cybersecurity",
+    "PLC",
+    "SCADA",
+    "IoT",
+    "n8n",
+    "Dubai",
+    "ESP32",
+  ],
   authors: [{ name: "Muhammed Asif" }],
+  openGraph: {
+    title: "Muhammed Asif — Automation Specialist",
+    description:
+      "Dubai-based Automation & Cybersecurity specialist building industrial control systems, IoT solutions, and AI-driven workflows.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -18,8 +31,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} min-h-screen`}>
+    <html lang="en">
+      <body>
         <SessionProvider>{children}</SessionProvider>
       </body>
     </html>
